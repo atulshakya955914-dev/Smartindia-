@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SmartKaam India - रोज़मर्रा के डिजिटल काम आसान करने वाले मुफ्त ऑनलाइन टूल।">
+<meta name="theme-color" content="#101827">
+<title>SmartKaam India — Free Online Tools</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--text:#f5f7fb;--muted:#a8b4c8;--accent:#55e0bd;--blue:#78a7ff;--line:#263650}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:linear-gradient(145deg,#0b1220,#101d31 60%,#0b1220);color:var(--text);line-height:1.55}
+.wrap{width:min(1100px,92%);margin:auto}.top{padding:20px 0;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-size:21px;font-weight:850;letter-spacing:.2px}.brand span{color:var(--accent)}.tag{color:var(--muted);font-size:13px}
+.hero{padding:44px 0 30px;text-align:center}.pill{display:inline-block;border:1px solid #285b59;background:#123b3a;color:#9df3dc;border-radius:99px;padding:6px 12px;font-size:12px;font-weight:700}.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.1;margin:17px 0 12px}.hero h1 em{font-style:normal;color:var(--accent)}.hero p{color:var(--muted);max-width:620px;margin:0 auto 22px}.search{width:min(560px,100%);display:flex;margin:0 auto;background:#fff;border-radius:14px;padding:5px}.search input{border:0;outline:0;flex:1;min-width:0;padding:12px;color:#142033;font-size:15px}.search button{border:0;border-radius:10px;background:#101d31;color:#fff;padding:0 16px;font-weight:700}
+.section-title{display:flex;align-items:end;justify-content:space-between;margin:26px 0 14px;gap:10px}.section-title h2{font-size:21px;margin:0}.section-title small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:18px;min-height:150px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#47756f}.ico{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:#203b4a;font-size:22px;margin-bottom:12px}.card h3{margin:0 0 5px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px}.card button,.action{margin-top:14px;border:0;border-radius:10px;padding:10px 14px;background:var(--accent);color:#08221d;font-weight:800;cursor:pointer}.workspace{margin:24px 0;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px;display:none}.workspace.show{display:block}.workspace h2{margin:0 0 6px}.workspace p{color:var(--muted);margin:0 0 15px;font-size:14px}textarea,input,select{font:inherit}.workspace textarea,.workspace input{width:100%;background:#0b1423;border:1px solid #30415b;color:var(--text);border-radius:11px;padding:12px;outline:none}.workspace textarea{min-height:125px;resize:vertical}.rowtools{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}.rowtools button{border:1px solid #38506b;background:#1b2a41;color:var(--text);padding:9px 13px;border-radius:10px;cursor:pointer}.rowtools button.primary{background:var(--accent);color:#08221d;border:0;font-weight:800}.result{margin-top:12px;color:#a6f2dc;white-space:pre-wrap;overflow-wrap:anywhere}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.notice{border:1px solid #344760;background:#101b2c;padding:14px;border-radius:14px;color:var(--muted);font-size:13px;margin:24px 0}.footer{border-top:1px solid var(--line);margin-top:38px;padding:24px 0 36px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:560px){.hero{padding:32px 0 22px}.hero h1{font-size:34px}.top{align-items:flex-start}.tag{text-align:right}.two{grid-template-columns:1fr}.workspace{padding:15px}}
+</style>
+</head>
+<body>
+<header class="wrap top"><div class="brand">⚡ SmartKaam <span>India</span></div><div class="tag">Simple tools. Smart work.<br>भारत के लिए मुफ्त टूल</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="pill">✨ FREE ONLINE TOOLS</div>
+<h1>आपका काम, अब <em>आसान</em></h1>
+<p>पढ़ाई, लिखाई और रोज़मर्रा के डिजिटल काम — एक ही जगह। तेज़, आसान और मोबाइल पर इस्तेमाल करने लायक।</p>
+<div class="search"><input id="search" placeholder="कोई टूल खोजें… जैसे Calculator"><button onclick="filterTools()">खोजें</button></div>
+</section>
+<div class="section-title"><h2>लोकप्रिय टूल्स</h2><small>अभी इस्तेमाल करें — बिना लॉगिन</small></div>
+<section class="grid" id="cards">
+<article class="card" data-keys="word counter words गिनती"><div class="ico">📝</div><h3>Word Counter</h3><p>शब्द, अक्षर और वाक्य गिनें।</p><button onclick="openTool('words')">टूल खोलें →</button></article>
+<article class="card" data-keys="text case converter uppercase lowercase text"><div class="ico">🔠</div><h3>Text Converter</h3><p>टेक्स्ट को UPPERCASE या lowercase करें।</p><button onclick="openTool('case')">टूल खोलें →</button></article>
+<article class="card" data-keys="calculator गणना जोड़ घटाना"><div class="ico">🧮</div><h3>Simple Calculator</h3><p>जोड़, घटाव, गुणा और भाग करें।</p><button onclick="openTool('calc')">टूल खोलें →</button></article>
+<article class="card" data-keys="age calculator उम्र जन्म तारीख"><div class="ico">🎂</div><h3>Age Calculator</h3><p>जन्मतिथि से अपनी उम्र जानें।</p><button onclick="openTool('age')">टूल खोलें →</button></article>
+<article class="card" data-keys="notes नोट लिखना save"><div class="ico">📒</div><h3>Quick Notes</h3><p>छोटे नोट लिखें और इसी डिवाइस में सेव करें।</p><button onclick="openTool('notes')">टूल खोलें →</button></article>
+<article class="card" data-keys="study study planner पढ़ाई timetable"><div class="ico">🎓</div><h3>Study Planner</h3><p>आज के पढ़ाई के काम लिखकर ट्रैक करें।</p><button onclick="openTool('study')">टूल खोलें →</button></article>
+</section>
+<section class="workspace" id="workspace">
+<h2 id="toolTitle">टूल</h2><p id="toolDesc"></p>
+<div id="toolBody"></div>
+</section>
+<div class="notice">🔒 <b>आपकी प्राइवेसी:</b> ये शुरुआती टूल आपके ब्राउज़र में काम करते हैं। Quick Notes और Study Planner का डेटा इसी डिवाइस के ब्राउज़र में सेव होता है। इस वेबसाइट पर अभी AI चैट या ऑनलाइन PDF कन्वर्ज़न शामिल नहीं है।</div>
+</main>
+<footer class="wrap footer"><span>© 2026 SmartKaam India</span><span>Made for everyday India 🇮🇳</span></footer>
+<script>
+const ws=document.getElementById('workspace'), body=document.getElementById('toolBody'), title=document.getElementById('toolTitle'), desc=document.getElementById('toolDesc');
+function openTool(t){ws.classList.add('show');let html='';
+const configs={
+words:['Word Counter','अपना टेक्स्ट लिखें। गिनती अपने आप अपडेट होगी।',`<textarea id="txt" placeholder="यहाँ अपना टेक्स्ट लिखें..." oninput="countWords()"></textarea><div class="result" id="count">शब्द: 0 | अक्षर: 0 | वाक्य: 0</div>`],
+case:['Text Converter','टेक्स्ट लिखें और अपनी ज़रूरत के अनुसार बदलें।',`<textarea id="txt" placeholder="यहाँ टेक्स्ट लिखें..."></textarea><div class="rowtools"><button class="primary" onclick="convert('upper')">UPPERCASE</button><button onclick="convert('lower')">lowercase</button><button onclick="convert('title')">Title Case</button><button onclick="copyText()">कॉपी करें</button></div><div class="result" id="msg"></div>`],
+calc:['Simple Calculator','सिर्फ नंबर और + − × ÷ तथा brackets इस्तेमाल करें।',`<input id="expr" inputmode="decimal" placeholder="उदाहरण: 25 * 4 + 10"><div class="rowtools"><button class="primary" onclick="calculate()">जवाब निकालें</button><button onclick="document.getElementById('expr').value=''">साफ़ करें</button></div><div class="result" id="answer"></div>`],
+age:['Age Calculator','अपनी जन्मतिथि चुनें।',`<input type="date" id="dob"><div class="rowtools"><button class="primary" onclick="ageCalc()">उम्र बताओ</button></div><div class="result" id="ageResult"></div>`],
+notes:['Quick Notes','आपका नोट इसी ब्राउज़र में सेव होगा।',`<textarea id="note" placeholder="अपना नोट यहाँ लिखें..."></textarea><div class="rowtools"><button class="primary" onclick="saveNote()">नोट सेव करें</button><button onclick="loadNote()">सेव नोट खोलें</button><button onclick="clearNote()">मिटाएँ</button></div><div class="result" id="noteMsg"></div>`],
+study:['Study Planner','आज के काम लिखें। पूरा होने पर टिक करें।',`<div class="two"><input id="task" placeholder="जैसे: गणित के 10 सवाल"><button class="primary" onclick="addTask()">काम जोड़ें</button></div><div id="tasks" class="result"></div>`]
+};
+[title.textContent,desc.textContent,html]=configs[t];body.innerHTML=html;
+if(t==='notes'){} if(t==='study')renderTasks();ws.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function filterTools(){let q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=(c.innerText+' '+c.dataset.keys).toLowerCase().includes(q)?'':'none')}
+function countWords(){let s=document.getElementById('txt').value.trim();document.getElementById('count').textContent=`शब्द: ${s?s.split(/\s+/).length:0} | अक्षर: ${s.length} | वाक्य: ${s?((s.match(/[.!?।]+/g)||[]).length||1):0}`}
+function convert(mode){let el=document.getElementById('txt');if(mode==='upper')el.value=el.value.toUpperCase();if(mode==='lower')el.value=el.value.toLowerCase();if(mode==='title')el.value=el.value.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());document.getElementById('msg').textContent='टेक्स्ट बदल गया।'}
+function copyText(){let el=document.getElementById('txt');el.select();if(navigator.clipboard)navigator.clipboard.writeText(el.value);document.getElementById('msg').textContent='कॉपी करने की कोशिश की गई।'}
+function calculate(){let s=document.getElementById('expr').value;if(!/^[0-9+\-*/().%\s]+$/.test(s)){document.getElementById('answer').textContent='कृपया केवल गणित के चिन्ह और नंबर लिखें।';return}try{let n=Function('"use strict";return ('+s+')')();document.getElementById('answer').textContent=Number.isFinite(n)?'जवाब: '+n:'यह गणना नहीं हो सकी।'}catch(e){document.getElementById('answer').textContent='कृपया सही गणना लिखें।'}}
+function ageCalc(){let v=document.getElementById('dob').value;if(!v)return;let b=new Date(v+'T00:00:00'),n=new Date();if(b>n){document.getElementById('ageResult').textContent='जन्मतिथि भविष्य की नहीं हो सकती।';return}let y=n.getFullYear()-b.getFullYear(),m=n.getMonth()-b.getMonth(),d=n.getDate()-b.getDate();if(d<0){m--;d+=new Date(n.getFullYear(),n.getMonth(),0).getDate()}if(m<0){y--;m+=12}document.getElementById('ageResult').textContent=`आपकी उम्र: ${y} साल, ${m} महीने और ${d} दिन।`}
+function saveNote(){localStorage.setItem('smartkaam_note',document.getElementById('note').value);document.getElementById('noteMsg').textContent='नोट इस डिवाइस में सेव हो गया।'}
+function loadNote(){document.getElementById('note').value=localStorage.getItem('smartkaam_note')||'';document.getElementById('noteMsg').textContent='सेव नोट लोड हो गया।'}
+function clearNote(){localStorage.removeItem('smartkaam_note');document.getElementById('note').value='';document.getElementById('noteMsg').textContent='नोट मिटा दिया गया।'}
+function getTasks(){try{return JSON.parse(localStorage.getItem('smartkaam_tasks')||'[]')}catch(e){return []}}
+function renderTasks(){let a=getTasks();document.getElementById('tasks').innerHTML=a.length?a.map((x,i)=>`<div style="padding:8px 0;border-bottom:1px solid #30415b"><label><input type="checkbox" ${x.done?'checked':''} onchange="toggleTask(${i},this.checked)" style="width:auto"> <span style="${x.done?'text-decoration:line-through;opacity:.6':''}">${escapeHtml(x.text)}</span></label> <button onclick="deleteTask(${i})" style="float:right">हटाएँ</button></div>`).join(''):'अभी कोई काम नहीं जोड़ा गया।'}
+function addTask(){let el=document.getElementById('task'),v=el.value.trim();if(!v)return;let a=getTasks();a.push({text:v,done:false});localStorage.setItem('smartkaam_tasks',JSON.stringify(a));el.value='';renderTasks()}
+function toggleTask(i,v){let a=getTasks();a[i].done=v;localStorage.setItem('smartkaam_tasks',JSON.stringify(a));renderTasks()}
+function deleteTask(i){let a=getTasks();a.splice(i,1);localStorage.setItem('smartkaam_tasks',JSON.stringify(a));renderTasks()}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+</script>
+</body></html>
